@@ -10,7 +10,7 @@ I build intelligent AI and Machine Learning solutions for FinTech, Fraud Risk Ma
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Beno%20Felix%20VP-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/benofelix/)
 [![GitHub](https://img.shields.io/badge/GitHub-BenoFelix-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BenoFelix)
-[![Portfolio](https://img.shields.io/badge/Portfolio-View%20Website-38BDF8?style=for-the-badge&logo=google-chrome&logoColor=white)](PASTE_PORTFOLIO_URL_HERE)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View%20Website-38BDF8?style=for-the-badge&logo=google-chrome&logoColor=white)](https://benofelix.github.io/BenoFelix_Portfolio/)
 
 ---
 
